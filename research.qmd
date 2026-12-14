@@ -2,6 +2,7 @@
 description: "RESEARCH PAGE"
 pagetitle: "Research"
 toc: false
+page-layout: full
 ---
 
 # Overview

@@ -15,7 +15,7 @@ website:
     foreground: "#545859"
     right:
       - href: index.qmd
-        text: Home
+        text: Welcome
       - href: people.qmd
         text: People
       - href: research.qmd
@@ -30,7 +30,7 @@ website:
         text: Contact 
   page-footer: 
     left: "&copy; 2026 T.J. Sullivan" 
-    center: "Adversity and Diversity in Advancing Personalized Treatment Lab<br>NAC 7/232, The City College of New York, New York, NY"
+    center: "ADAPT Lab, NAC 7/232, The City College of New York, New York, NY"
     right:  
       - icon: envelope
         href: contact.html
@@ -55,7 +55,7 @@ website:
 
 format:
   html:
-    theme: lux
+    theme: zephyr
     css: styles.css
     toc: true
     footnotes-hover: true

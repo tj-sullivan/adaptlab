@@ -1,6 +1,5 @@
 ---
 title: "People"
-subtitle: "Who we are"
 #image: files/group.jpeg
 page-layout: full
 date-format: "YYYY-MM"
