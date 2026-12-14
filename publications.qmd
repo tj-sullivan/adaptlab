@@ -1,34 +1,61 @@
 ---
 title: "Publications"
 description-meta: "Information, pdfs, and social metrics of papers"
-#page-layout: full
+page-layout: full
 #back-to-top-navigation: true
 title-block-banner: false
-css: custom.css
+
+format:
+  html:
+    link-external-newwindow: true
 ---
 
+We list peer-reviewed publications by Dr. Sullivan and members of the ADAPT Lab below.
 
-<!--Include academic icons or buttons-->
-{{< include /files/includes/_academic.qmd >}}
+## 2026
 
-Notes: \* corresponding author; <sup>GS</sup> graduate student advisee; <sup>VS</sup> visiting scholar; ![](https://drganghe.github.io/files/images/highly-cited-paper-badge.png "ESI Highly Cited Paper"){width=20 fig-alt="Highly cited paper"} ESI [Highly Cited Paper](https://webofscience.help.clarivate.com/en-us/Content/esi-highly-cited-papers.html) (top 1%); ![](https://drganghe.github.io/files/images/hot-paper-badge.png "ESI Hot Paper"){width=20 fig-alt="Hot paper"} ESI [Hot Paper](https://webofscience.help.clarivate.com/en-us/Content/esi-hot-papers.html) (top 0.1%) 
+**Sullivan, T. J.**, Katz, M., Behari, K., McMillen, K., Cersosimo, B., Hatzenbuehler, M. L., Safren, S. A., & Pachankis, J. E. (2026). [Measuring LGBTQ-affirmative therapist behavior: Development of the LGBTQ Affirmation and Discussion In-Session (LADI) Inventory.](https://doi.org/10.1080/10503307.2026.2743594) *Psychotherapy Research*. Advance online publication. [[OSF](https://osf.io/97kr2/)] [[Code](https://github.com/tj-sullivan/ladi)]
 
-Total citations as of January 2025:
+**Sullivan, T. J.**, O’Leary, K. D., & Davila, J. (2026). [Internalized stigma, negative affect, and intimate partner violence perpetration among sexual minority couples.](https://doi.org/10.1037/fam0001453) *Journal of Family Psychology, 40*(3), 321-331. [[OSF](https://osf.io/yzvnq/)] [[Code](https://github.com/tj-sullivan/dissertation/tree/update-for-pub)]
 
-- [Web of Science](https://www.webofscience.com): 100,000 (h-index = 100)   
-- [Google Scholar](https://scholar.google.com/citations?user=qc6CJjYAAAAJ&hl=en): 179,000 (h-index = 127, i10-index = 377) 
+**Sullivan, T. J.**, O’Leary, K. D., & Bannon, S. M. (2026). [A qualitative study of couple therapy exclusion practices related to mutual physical intimate partner violence.](https://doi.org/10.1111/jmft.70108 ) *Journal of Marriage and Family Therapy, 52*(1), e70108. 
 
-## Selected Work
+## 2025
 
-Einstein, A., Podolsky, B., & Rosen, N. (1935). [Can quantum-mechanical description of physical reality be considered complete?](posts/paper-title/index.qmd). *Physical review*, 47(10), 777. \[[pdf](https://scholar.google.com/)\] \[[code and data](https://doi.org)\] ![](https://drganghe.github.io/files/images/highly-cited-paper-badge.png "ESI Highly Cited Paper"){width=20 fig-alt="Highly cited paper"} ![](https://drganghe.github.io/files/images/hot-paper-badge.png "ESI Hot Paper"){width=20 fig-alt="Hot paper"} <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRev.47.777" data-style="large_rectangle"></span> <div data-badge-popover="right" data-badge-type="1" data-doi="10.1103/PhysRev.47.777" data-hide-no-mentions="true" class="altmetric-embed"></div>     
+Pachankis, J. E., Maiolatesi, A. J., **Sullivan, T. J.**, Ankrum, H., & Lebowitz, M. S. (2025). [Sexual minority individuals’ explanations for the sexual orientation disparity in depression: Relevance to their well-being and optimism.](https://doi.org/10.1037/sgd0000810) *Psychology of Sexual Orientation and Gender Diversity*. Advance online publication. 
 
+Gates, M. V., **Sullivan, T. J.**, Mattson, R. E., Young, S., Massey, S., Balderrama-Durbin, C. (2025). [Explicating the direct and indirect effects of distal and proximal minority stressors and physical violence perpetration among same-gender and different-gender lesbian, gay, and bisexual couples.](https://doi.org/10.1037/sgd0000790) *Psychology of Sexual Orientation and Gender Diversity*. Advance online publication. 
 
-<center><hr style="width:50%"></center>
+**Sullivan, T. J.**, Huang, H., Vilkin, E., Brandt, S., & Davila, J. (2025). [A measurement invariance/equivalence study of sexual minority stress measures across sexual orientation, gender identity, and race/ethnicity.](https://doi.org/10.1037/sgd0000681) *Psychology of Sexual Orientation and Gender Diversity, 12*(3), 468-476. 
 
-Einstein, A. (1965). Concerning an heuristic point of view toward the emission and transformation of light. *American Journal of Physics*, 33(5), 367. [[pdf](https://icg.isy.liu.se/en/phd-courses/quantum_foundations/references/Einstein1905b.pdf)] <span class="__dimensions_badge_embed__" data-doi="10.1038/s41560-023-01304-w" data-style="large_rectangle"></span> <div data-badge-popover="right" data-badge-type="1" data-doi="10.1038/s41560-023-01304-w" data-hide-no-mentions="true" class="altmetric-embed"></div>
+Brandt, S., **Sullivan, T. J.**, Luginbuehl, T., O’Leary, K. D. & Davila, J. (2025). [Associations between internalized heterosexism, verbal intimacy, and affectionate touch provision among sexual minority couples.](https://doi.org/10.1037/cfp0000245) *Couple and Family Psychology: Research and Practice, 14*(1), 40-55.
 
+## 2023
 
+**Sullivan, T. J.**, O’Leary, K. D., & Davila, J. (2023). [A multimethod examination of stress and support among sexual minority couples.](https://doi.org/10.1177/02654075221145637 ) *Journal of Social and Personal Relationships, 40*(7), 2349-2371. 
 
-<!--Include social share buttons-->
+## 2022
 
-{{< include /files/includes/_socialshare.qmd >}}
+Vilkin, E., **Sullivan, T. J.**, & Goldfried, M. R. (2022). [Conceptualizing the therapeutic relationship: Mediator or moderator of change?](https://doi.org/10.1037/int0000278) *Journal of Psychotherapy Integration, 32*(3), 276-290. 
+
+**Sullivan, T. J.** & Davila, J. (2022). [Inventory of Dating Stress: Initial psychometric evaluation and construct validity.](https://doi.org/10.1177/02654075221078295) *Journal of Social and Personal Relationships, 39*(8), 2366-2387. 
+
+## 2021
+
+Perry, N. S., **Sullivan, T. J.**, Leo, K., Huebner, D. M., O’Leary, K. D., & Baucom, B. R. W. (2021). [Using web-based technologies to increase reach, inclusion, and generalizability in behavioral observation research.](https://doi.org/10.1037/fam0000856) *Journal of Family Psychology, 35*(7), 983-993. 
+
+## 2019
+
+Pachankis, J. E., McConocha, E. M., Reynolds, J., Winston, R., Adeyinka, O., Harkness, A., Burton, C. L., Behari, K., **Sullivan, T. J.**, Eldahan, A. I., Esserman, D. A., Hatzenbuehler, M. L., & Safren, S. A. (2019). P[roject ESTEEM protocol: A randomized controlled trial of an LGBTQ-affirmative treatment for young adult sexual minority men’s mental and sexual health.](https://doi.org/10.1186/s12889-019-7346-4) *BMC Public Health, 19*, 1086-1098. 
+
+## 2018
+
+Pachankis, J. E., **Sullivan, T. J.**, & Moore, N. F. (2018). [A 7-year longitudinal study of sexual minority young men’s parental relationships and mental health.](http://dx.doi.org/10.1037/fam0000427) J*ournal of Family Psychology, 32*(8), 1068-1077. 
+
+**Sullivan, T. J.**, Leifker, F. R., & Marshall, A. D. (2018). [Observed emotional expressivity, posttraumatic stress disorder symptoms, and intimate partner violence perpetration among community couples.](https://doi.org/10.1002/jts.22296) *Journal of Traumatic Stress, 31*(3), 352-361. 
+
+Pachankis, J. E., **Sullivan, T. J.**, Feinstein, B. A., & Newcomb, M. E. (2018). [Young gay and bisexual men’s stigma experiences and mental health: An 8-year longitudinal study.](http://dx.doi.org/10.1037/dev0000518  ) *Developmental Psychology, 54*(7), 1381-1393. 
+
+## 2017
+
+**Sullivan, T. J.**, Feinstein, B. A., Marshall, A. D., & Mustanski, B. (2017). [Trauma, discrimination, and romantic relationship functioning: A longitudinal investigation among LGB young adults.](http://dx.doi.org/10.1037/sgd0000249) *Psychology of Sexual Orientation and Gender Diversity, 4*(4), 481-490. 

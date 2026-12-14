@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7aed2f857f2050fabac8524a374eb353.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4d099b92414eb436ff4120b4230e38f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -74,48 +77,28 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
-
 <!-- 
-
 Load Academicons v1: https://jpswalsh.github.io/academicons/
-
 -->
-
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
-
 
 <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
 
 
-
-
-
 <!---
-
 The following code are needed to show dimension citation and altmetrics.
-
 https://api.altmetric.com/embeds.html
-
 https://badge.dimensions.ai/
-
 --->
-
-
 
 <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 
-
-
 <script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
-
-
 
 <script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
 
 
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="custom.css">
 <meta property="og:title" content="Publications – ADAPT Lab at CCNY">
 <meta property="og:description" content="Quarto Academic Website Template adapted by Dr.&nbsp;Gang He">
 <meta property="og:image" content="https://quarto.org/quarto.png">
@@ -175,7 +158,7 @@ https://badge.dimensions.ai/
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -183,12 +166,19 @@ https://badge.dimensions.ai/
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#selected-work" id="toc-selected-work" class="nav-link active" data-scroll-target="#selected-work">Selected Work</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">2026</a></li>
+  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2025</a></li>
+  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">2023</a></li>
+  <li><a href="#section-3" id="toc-section-3" class="nav-link" data-scroll-target="#section-3">2022</a></li>
+  <li><a href="#section-4" id="toc-section-4" class="nav-link" data-scroll-target="#section-4">2021</a></li>
+  <li><a href="#section-5" id="toc-section-5" class="nav-link" data-scroll-target="#section-5">2019</a></li>
+  <li><a href="#section-6" id="toc-section-6" class="nav-link" data-scroll-target="#section-6">2018</a></li>
+  <li><a href="#section-7" id="toc-section-7" class="nav-link" data-scroll-target="#section-7">2017</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -197,7 +187,7 @@ https://badge.dimensions.ai/
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-left">
 
     
   
@@ -209,50 +199,46 @@ https://badge.dimensions.ai/
 </header>
 
 
-<!--Include academic icons or buttons-->
-<!-- 
-Load Academicons v1: https://jpswalsh.github.io/academicons/
--->
-<p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
-<p><link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css"></p>
-<!---
-The following code are needed to show dimension citation and altmetrics.
-https://api.altmetric.com/embeds.html
-https://badge.dimensions.ai/
---->
-<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
-<script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
-<script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
-<p>Notes: * corresponding author; <sup>GS</sup> graduate student advisee; <sup>VS</sup> visiting scholar; <img src="https://drganghe.github.io/files/images/highly-cited-paper-badge.png" title="ESI Highly Cited Paper" class="img-fluid" alt="Highly cited paper" width="20"> ESI <a href="https://webofscience.help.clarivate.com/en-us/Content/esi-highly-cited-papers.html">Highly Cited Paper</a> (top 1%); <img src="https://drganghe.github.io/files/images/hot-paper-badge.png" title="ESI Hot Paper" class="img-fluid" alt="Hot paper" width="20"> ESI <a href="https://webofscience.help.clarivate.com/en-us/Content/esi-hot-papers.html">Hot Paper</a> (top 0.1%)</p>
-<p>Total citations as of January 2025:</p>
-<ul>
-<li><a href="https://www.webofscience.com">Web of Science</a>: 100,000 (h-index = 100)<br>
-</li>
-<li><a href="https://scholar.google.com/citations?user=qc6CJjYAAAAJ&amp;hl=en">Google Scholar</a>: 179,000 (h-index = 127, i10-index = 377)</li>
-</ul>
-<section id="selected-work" class="level2">
-<h2 class="anchored" data-anchor-id="selected-work">Selected Work</h2>
-Einstein, A., Podolsky, B., &amp; Rosen, N. (1935). <a href="posts/paper-title/index.qmd">Can quantum-mechanical description of physical reality be considered complete?</a>. <em>Physical review</em>, 47(10), 777. [<a href="https://scholar.google.com/">pdf</a>] [<a href="https://doi.org">code and data</a>] <img src="https://drganghe.github.io/files/images/highly-cited-paper-badge.png" title="ESI Highly Cited Paper" class="img-fluid" alt="Highly cited paper" width="20"> <img src="https://drganghe.github.io/files/images/hot-paper-badge.png" title="ESI Hot Paper" class="img-fluid" alt="Hot paper" width="20"> <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRev.47.777" data-style="large_rectangle"></span>
-<div class="altmetric-embed" data-badge-popover="right" data-badge-type="1" data-doi="10.1103/PhysRev.47.777" data-hide-no-mentions="true">
-
-</div>
-<center>
-<hr style="width:50%">
-</center>
-Einstein, A. (1965). Concerning an heuristic point of view toward the emission and transformation of light. <em>American Journal of Physics</em>, 33(5), 367. [<a href="https://icg.isy.liu.se/en/phd-courses/quantum_foundations/references/Einstein1905b.pdf">pdf</a>] <span class="__dimensions_badge_embed__" data-doi="10.1038/s41560-023-01304-w" data-style="large_rectangle"></span>
-<div class="altmetric-embed" data-badge-popover="right" data-badge-type="1" data-doi="10.1038/s41560-023-01304-w" data-hide-no-mentions="true">
-
-</div>
-<!--Include social share buttons-->
-<!-- 
-AddToAny check more: https://www.addtoany.com/buttons/for/website 
-Using includes will make edits easier, will only need to add or remove button here if needed.
-https://quarto.org/docs/authoring/includes.html
--->
-<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
-<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_bluesky"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
-</div>
-<script async="" src="https://static.addtoany.com/menu/page.js"></script>
+<p>We list peer-reviewed publications by Dr.&nbsp;Sullivan and members of the ADAPT Lab below.</p>
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section">2026</h2>
+<p><strong>Sullivan, T. J.</strong>, Katz, M., Behari, K., McMillen, K., Cersosimo, B., Hatzenbuehler, M. L., Safren, S. A., &amp; Pachankis, J. E. (2026). <a href="https://doi.org/10.1080/10503307.2026.2743594">Measuring LGBTQ-affirmative therapist behavior: Development of the LGBTQ Affirmation and Discussion In-Session (LADI) Inventory.</a> <em>Psychotherapy Research</em>. Advance online publication. [<a href="https://osf.io/97kr2/">OSF</a>] [<a href="https://github.com/tj-sullivan/ladi">Code</a>]</p>
+<p><strong>Sullivan, T. J.</strong>, O’Leary, K. D., &amp; Davila, J. (2026). <a href="https://doi.org/10.1037/fam0001453">Internalized stigma, negative affect, and intimate partner violence perpetration among sexual minority couples.</a> <em>Journal of Family Psychology, 40</em>(3), 321-331. [<a href="https://osf.io/yzvnq/">OSF</a>] [<a href="https://github.com/tj-sullivan/dissertation/tree/update-for-pub">Code</a>]</p>
+<p><strong>Sullivan, T. J.</strong>, O’Leary, K. D., &amp; Bannon, S. M. (2026). <a href="https://doi.org/10.1111/jmft.70108">A qualitative study of couple therapy exclusion practices related to mutual physical intimate partner violence.</a> <em>Journal of Marriage and Family Therapy, 52</em>(1), e70108.</p>
+</section>
+<section id="section-1" class="level2">
+<h2 class="anchored" data-anchor-id="section-1">2025</h2>
+<p>Pachankis, J. E., Maiolatesi, A. J., <strong>Sullivan, T. J.</strong>, Ankrum, H., &amp; Lebowitz, M. S. (2025). <a href="https://doi.org/10.1037/sgd0000810">Sexual minority individuals’ explanations for the sexual orientation disparity in depression: Relevance to their well-being and optimism.</a> <em>Psychology of Sexual Orientation and Gender Diversity</em>. Advance online publication.</p>
+<p>Gates, M. V., <strong>Sullivan, T. J.</strong>, Mattson, R. E., Young, S., Massey, S., Balderrama-Durbin, C. (2025). <a href="https://doi.org/10.1037/sgd0000790">Explicating the direct and indirect effects of distal and proximal minority stressors and physical violence perpetration among same-gender and different-gender lesbian, gay, and bisexual couples.</a> <em>Psychology of Sexual Orientation and Gender Diversity</em>. Advance online publication.</p>
+<p><strong>Sullivan, T. J.</strong>, Huang, H., Vilkin, E., Brandt, S., &amp; Davila, J. (2025). <a href="https://doi.org/10.1037/sgd0000681">A measurement invariance/equivalence study of sexual minority stress measures across sexual orientation, gender identity, and race/ethnicity.</a> <em>Psychology of Sexual Orientation and Gender Diversity, 12</em>(3), 468-476.</p>
+<p>Brandt, S., <strong>Sullivan, T. J.</strong>, Luginbuehl, T., O’Leary, K. D. &amp; Davila, J. (2025). <a href="https://doi.org/10.1037/cfp0000245">Associations between internalized heterosexism, verbal intimacy, and affectionate touch provision among sexual minority couples.</a> <em>Couple and Family Psychology: Research and Practice, 14</em>(1), 40-55.</p>
+</section>
+<section id="section-2" class="level2">
+<h2 class="anchored" data-anchor-id="section-2">2023</h2>
+<p><strong>Sullivan, T. J.</strong>, O’Leary, K. D., &amp; Davila, J. (2023). <a href="https://doi.org/10.1177/02654075221145637">A multimethod examination of stress and support among sexual minority couples.</a> <em>Journal of Social and Personal Relationships, 40</em>(7), 2349-2371.</p>
+</section>
+<section id="section-3" class="level2">
+<h2 class="anchored" data-anchor-id="section-3">2022</h2>
+<p>Vilkin, E., <strong>Sullivan, T. J.</strong>, &amp; Goldfried, M. R. (2022). <a href="https://doi.org/10.1037/int0000278">Conceptualizing the therapeutic relationship: Mediator or moderator of change?</a> <em>Journal of Psychotherapy Integration, 32</em>(3), 276-290.</p>
+<p><strong>Sullivan, T. J.</strong> &amp; Davila, J. (2022). <a href="https://doi.org/10.1177/02654075221078295">Inventory of Dating Stress: Initial psychometric evaluation and construct validity.</a> <em>Journal of Social and Personal Relationships, 39</em>(8), 2366-2387.</p>
+</section>
+<section id="section-4" class="level2">
+<h2 class="anchored" data-anchor-id="section-4">2021</h2>
+<p>Perry, N. S., <strong>Sullivan, T. J.</strong>, Leo, K., Huebner, D. M., O’Leary, K. D., &amp; Baucom, B. R. W. (2021). <a href="https://doi.org/10.1037/fam0000856">Using web-based technologies to increase reach, inclusion, and generalizability in behavioral observation research.</a> <em>Journal of Family Psychology, 35</em>(7), 983-993.</p>
+</section>
+<section id="section-5" class="level2">
+<h2 class="anchored" data-anchor-id="section-5">2019</h2>
+<p>Pachankis, J. E., McConocha, E. M., Reynolds, J., Winston, R., Adeyinka, O., Harkness, A., Burton, C. L., Behari, K., <strong>Sullivan, T. J.</strong>, Eldahan, A. I., Esserman, D. A., Hatzenbuehler, M. L., &amp; Safren, S. A. (2019). P<a href="https://doi.org/10.1186/s12889-019-7346-4">roject ESTEEM protocol: A randomized controlled trial of an LGBTQ-affirmative treatment for young adult sexual minority men’s mental and sexual health.</a> <em>BMC Public Health, 19</em>, 1086-1098.</p>
+</section>
+<section id="section-6" class="level2">
+<h2 class="anchored" data-anchor-id="section-6">2018</h2>
+<p>Pachankis, J. E., <strong>Sullivan, T. J.</strong>, &amp; Moore, N. F. (2018). <a href="http://dx.doi.org/10.1037/fam0000427">A 7-year longitudinal study of sexual minority young men’s parental relationships and mental health.</a> J<em>ournal of Family Psychology, 32</em>(8), 1068-1077.</p>
+<p><strong>Sullivan, T. J.</strong>, Leifker, F. R., &amp; Marshall, A. D. (2018). <a href="https://doi.org/10.1002/jts.22296">Observed emotional expressivity, posttraumatic stress disorder symptoms, and intimate partner violence perpetration among community couples.</a> <em>Journal of Traumatic Stress, 31</em>(3), 352-361.</p>
+<p>Pachankis, J. E., <strong>Sullivan, T. J.</strong>, Feinstein, B. A., &amp; Newcomb, M. E. (2018). <a href="http://dx.doi.org/10.1037/dev0000518">Young gay and bisexual men’s stigma experiences and mental health: An 8-year longitudinal study.</a> <em>Developmental Psychology, 54</em>(7), 1381-1393.</p>
+</section>
+<section id="section-7" class="level2">
+<h2 class="anchored" data-anchor-id="section-7">2017</h2>
+<p><strong>Sullivan, T. J.</strong>, Feinstein, B. A., Marshall, A. D., &amp; Mustanski, B. (2017). <a href="http://dx.doi.org/10.1037/sgd0000249">Trauma, discrimination, and romantic relationship functioning: A longitudinal investigation among LGB young adults.</a> <em>Psychology of Sexual Orientation and Gender Diversity, 4</em>(4), 481-490.</p>
 
 
 </section>
