@@ -16,6 +16,8 @@ page-layout: full
 #           </style>
 ---
 
+The **A**dversity, **D**yadic **A**daptation, and **P**rincipled **T**herapy (ADAPT) Lab: Advancing research in stress, relationships, and psychological health to inform personalized treatment for diverse populations. 
+
 ::: {.text-center}
 
 ![](\files\images\harris_hall.jpg){width=50%}
